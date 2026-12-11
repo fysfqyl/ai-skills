@@ -6,7 +6,7 @@
 
 | Skill 名称 | 说明 | 路径 |
 | --- | --- | --- |
-| ntigravity-global-chinese-setup | 配置 Antigravity 全局中文回复规则（中文原生协议 v5.0）及标准规则/技能目录速查 | [SKILL.md](skills/antigravity-global-chinese-setup/SKILL.md) |
+| Antigravity-global-chinese-setup | 配置 Antigravity 全局中文回复规则（中文原生协议 v5.0）及标准规则/技能目录速查 | [SKILL.md](skills/antigravity-global-chinese-setup/SKILL.md) |
 | zte-u60pro-persistent-ssh | 通过 USB ADB 为中兴 U60 Pro（MU5250）5G 随身路由器部署、验证及恢复持久化 Dropbear SSH 服务 | [SKILL.md](skills/zte-u60pro-persistent-ssh/SKILL.md) |
 
 ## 目录结构
