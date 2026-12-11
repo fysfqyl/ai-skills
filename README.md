@@ -2,6 +2,12 @@
 
 用于存放和管理个人 AI Agent Skills 的仓库。
 
+## 已有 Skills
+
+| Skill 名称 | 说明 | 路径 |
+| --- | --- | --- |
+| zte-u60pro-persistent-ssh | 通过 USB ADB 为中兴 U60 Pro（MU5250）5G 随身路由器部署、验证及恢复持久化 Dropbear SSH 服务 | [SKILL.md](skills/zte-u60pro-persistent-ssh/SKILL.md) |
+
 ## 目录结构
 
 ```text
